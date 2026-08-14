@@ -48,7 +48,7 @@ function renderizarCursos(lista){
         const card = document.createElement("div");
 
         // coloca uma classe (para o CSS estilizar)
-        card.classList.add("card-curso");
+        card.classList.add("curso");
 
         // coloca o conteúdo dentro do CARD
         card.innerHTML = `
@@ -57,7 +57,7 @@ function renderizarCursos(lista){
             <p> ${curso.desc} </p>
             <p><strong>CH: <strong> ${curso.ch}  </p>
             <a href=${curso.url}>
-            <button class="btn-detalhes">Ver Detalhes</button>
+            <button class="btn-curso">Ver Detalhes</button>
             </a>
         `;
         // coloca o card dentro da lista

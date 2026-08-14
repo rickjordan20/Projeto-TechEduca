@@ -1,5 +1,7 @@
 // 1 - Pega a tag do formulário pelo ID no HTML
 const form = document.getElementById("formContato");
+const mens = document.getElementById("mensagemContato");
+mens.textContent = "";
 
 // 2 - Fica "ouvindo" o momento que o usuário clicar em Enviar
 form.addEventListener("submit", async function(event){
@@ -37,7 +39,9 @@ form.addEventListener("submit", async function(event){
         const dados = await resposta.text();
 
         // 8 - Mostra os dados para o usuário
-        alert(dados);
+        mens.textContent= "Mensagem enviada com sucesso!";
+
+      
 
         // 9 - Limpa a resposta para o usuário
         form.reset();
@@ -45,6 +49,7 @@ form.addEventListener("submit", async function(event){
     }catch(erro){
         // 10 - Se algo deu errado, avisa o usuário
         //alert(`Erro: ${erro}`);
+        mens.textContent = "Erro ao enviar mensagem."
         console.error(erro);
     }
 
