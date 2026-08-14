@@ -1,24 +1,37 @@
 [
     {
+        "id":1,
         "título":"Desenvolvimento Web",
         "img": "../imagens/curso1.jpg",
         "desc": "Aprenda HTML, CSS, JavaScript e práticas modernas de desenvolvimento.",
         "ch":40,
-        "url":"curso-desenvolvimento-web.html"
+        "publico": "Indicado para estudantes iniciantes que desejam aprender desenvolvimento web.",
+        "conteudo":"HTML, CSS, JavaScript, responsividade, organização de arquivos e boas",
+        "modalidade":"Presencial com práticas em laboratório.",
+        "nivel":"Iniciante"
     },
     {
+        "id":2,
         "título":"Informática Básica",
         "img": "../imagens/curso2.jpg",
         "desc": "Domine o uso do computador e aplicativos essenciais.",
         "ch":30,
-        "url":"curso-informatica-basica.html"
+         "publico": "Indicado para quem deseja desenvolver conhecimentos básicos em informática.",
+        "conteudo":"Windows, internet, e-mail, organização de arquivos, Word, Excel e PowerPoint básico",
+        "modalidade":"Presencial",
+        "nivel":"Básico"
+        
     },
     {
+        "id":3,
         "título":"Design Gráfico",
         "img": "../imagens/design.jpg",
         "desc": "Domine edição de foto e vídeo em nível profissional",
         "ch":80,
-        "url":"curso-design-grafico.html"
+        "publico": "Indicado para estudantes interessados em games, programação e criatividade digital.",
+        "conteudo":"Lógica de jogos, personagens, cenários, interatividade, mecânicas básicas e publicação de protótipos.",
+        "modalidade":"Presencial com atividades práticas",
+        "nivel":"Intermediário"
     }
 
 ]

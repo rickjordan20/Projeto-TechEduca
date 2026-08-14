@@ -15,6 +15,32 @@ form.addEventListener("submit", async function(event){
     const email = document.getElementById("email").value; //HTMLInputElement -> valor
     const mensagem = document.getElementById("mensagem").value; //HTMLTextAreaElement ->valor
 
+    if(nome === ""){
+        mens.textContent = "Preencha o nome completo"
+        return
+    }
+    else if(/\d/.test(nome)){
+        mens.textContent = "Não é permitido número no campo Nome!"
+        return
+    }
+    else if(email === ""){
+        mens.textContent = "Preencha o seu e-mai"
+        return
+    } 
+    else if(!email.includes("@") || !email.includes(".")){
+        mens.textContent = "Formato inválido! Digite um e-mail válido."
+        return
+    }
+    else if(mensagem === ""){
+        mens.textContent = "Preencha a mensagem"
+        return
+
+    } else if(mensagem.length > 250){
+        mens.textContent = "A mensagem de conter no máximo 250 caracteres"
+        return
+    }
+
+
     // 5 - Agrupa os dados em um OBJETO 
     // (como uma caixinha organizadora)
     const novaMensagem = {nome,email,mensagem}

@@ -56,7 +56,7 @@ function renderizarCursos(lista){
             <img src=${curso.img} width="55" heigth="55">
             <p> ${curso.desc} </p>
             <p><strong>CH: <strong> ${curso.ch}  </p>
-            <a href=${curso.url}>
+            <a href="detalhes-curso.html?id=${curso.id}">
             <button class="btn-curso">Ver Detalhes</button>
             </a>
         `;
